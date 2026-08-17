@@ -1,0 +1,21 @@
+text,label
+"Hello John, your meeting is scheduled for tomorrow at 10 AM. Please find the agenda attached.",Safe
+"Your Amazon account has been successfully updated. Thank you for using our service.",Safe
+"Hi team, please find the monthly sales report attached for your review.",Safe
+"Your bank statement for this month is now available. Please log in through the official website.",Safe
+"Dear customer, your order has been shipped and will arrive tomorrow.",Safe
+"Your GitHub notification: A new pull request has been created in your repository.",Safe
+"Thank you for registering for our conference. We look forward to seeing you.",Safe
+"Your password was changed successfully. If this was you, no action is required.",Safe
+"Hello, please find the project meeting notes attached.",Safe
+"Your electricity bill is ready. Please pay before the due date.",Safe
+"URGENT! Your bank account has been suspended. Click here immediately to verify your account.",Phishing
+"Congratulations! You have won a $1,000 prize. Click http://winner-prize.com to claim your reward.",Phishing
+"Your password will expire today. Verify your account at http://secure-login-example.com immediately.",Phishing
+"WARNING! Your account has been compromised. Send your username and password to verify your identity.",Phishing
+"Dear customer, unusual activity was detected. Click http://account-verification-example.com to restore access.",Phishing
+"You have received an urgent payment request. Confirm your bank details at http://payment-check-example.com.",Phishing
+"Your email account will be deleted within 24 hours. Click http://verify-mail-example.com to prevent deletion.",Phishing
+"Congratulations, you have been selected for a cash reward. Provide your bank information to receive the money.",Phishing
+"URGENT SECURITY ALERT! Login immediately at http://security-update-example.com to avoid account suspension.",Phishing
+"Your account requires immediate verification. Enter your password and credit card information at http://verify-account-example.com.",Phishing
